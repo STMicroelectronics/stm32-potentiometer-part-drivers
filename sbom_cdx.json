@@ -1,10 +1,10 @@
 {
     "bomFormat": "CycloneDX",
     "specVersion": "1.5",
-    "serialNumber": "urn:uuid:1fae6d48-7818-4170-8411-74313015ac7d",
+    "serialNumber": "urn:uuid:9442ed06-7eb3-45d3-91f5-e04fe4bab2a8",
     "version": 1,
     "metadata": {
-        "timestamp": "2026-08-25T13:25:25Z",
+        "timestamp": "2026-10-29T10:04:02Z",
         "tools": [
             {
                 "vendor": "Black Duck",
@@ -24,9 +24,9 @@
         ],
         "component": {
             "type": "application",
-            "bom-ref": "1796acef-c756-40d7-b43f-3ece7c67c398",
+            "bom-ref": "c552d786-3124-4a15-a695-2b9688b491fc",
             "name": "potentiometer_Part_Drivers",
-            "version": "2.0.0",
+            "version": "2.0.1",
             "licenses": [
                 {
                     "license": {
@@ -44,7 +44,7 @@
                 },
                 {
                     "name": "BlackDuck-ComponentVersion",
-                    "value": "1796acef-c756-40d7-b43f-3ece7c67c398"
+                    "value": "c552d786-3124-4a15-a695-2b9688b491fc"
                 }
             ]
         },
@@ -55,10 +55,9 @@
     "components": [
         {
             "type": "library",
-            "bom-ref": "1796acef-c756-40d7-b43f-3ece7c67c398---9242ab58-1317-4c1d-9dd3-f7a788a8ab45",
-            "author": "STMicroelectronics",
+            "bom-ref": "c552d786-3124-4a15-a695-2b9688b491fc---4ba40cba-3336-45aa-a758-8eb1bc4fb53a",
             "name": "potentiometer_Part_Drivers",
-            "version": "2.0.0",
+            "version": "2.0.1",
             "licenses": [
                 {
                     "license": {
@@ -76,16 +75,16 @@
                 },
                 {
                     "name": "BlackDuck-ComponentVersion",
-                    "value": "9242ab58-1317-4c1d-9dd3-f7a788a8ab45"
+                    "value": "4ba40cba-3336-45aa-a758-8eb1bc4fb53a"
                 }
             ]
         }
     ],
     "dependencies": [
         {
-            "ref": "1796acef-c756-40d7-b43f-3ece7c67c398",
+            "ref": "c552d786-3124-4a15-a695-2b9688b491fc",
             "dependsOn": [
-                "1796acef-c756-40d7-b43f-3ece7c67c398---9242ab58-1317-4c1d-9dd3-f7a788a8ab45"
+                "c552d786-3124-4a15-a695-2b9688b491fc---4ba40cba-3336-45aa-a758-8eb1bc4fb53a"
             ]
         }
     ]

@@ -11,10 +11,16 @@
       <stm32:pack type="PARTDRV" friendlyName="potentiometer" shortDesc="potentiometer part driver">
         <relocation-info parent="part_drivers" layer="" element=""/>
         <compatibility>
+          <release version="2.0.1">
+            <applicable-schema schemaType="sw-configuration" schemaVersion="3.8.0"/>
+            <applicable-api-group apiType="codegen-getters">
+              <applicable-api apiType="SWConfigurationAPI" apiVersion="1.11.0"/>
+            </applicable-api-group>
+          </release>
           <release version="2.0.0">
             <applicable-schema schemaType="sw-configuration" schemaVersion="3.8.0"/>
             <applicable-api-group apiType="codegen-getters">
-              <applicable-api apiType="SWConfigurationAPI" apiVersion="1.0.0" />
+              <applicable-api apiType="SWConfigurationAPI" apiVersion="1.0.0"/>
             </applicable-api-group>
           </release>
         </compatibility>
@@ -29,6 +35,9 @@
     <changelog id="Release Notes" name="Release_Notes.html"/>
   </changelogs>
   <releases>
+    <release version="2.0.1" date="2026-10-28">
+      Refer to Release_Notes.md for release details.
+    </release>
     <release version="2.0.0" date="2026-08-25">
       Refer to Release_Notes.md for release details.
     </release>
@@ -57,9 +66,9 @@
         <command host="win">.config/gen_code.bat</command>
         <command host="linux">.config/gen_code.sh</command>
         <command host="mac">.config/gen_code.sh</command>
+        <argument>STMicroelectronics.potentiometer_part_drivers.gpdsc.hbs</argument>
         <argument>potentiometer_mx2codegen</argument>
         <argument>$G</argument>
-        <argument>STMicroelectronics.potentiometer_part_drivers.gpdsc.hbs</argument>
         <argument mode="dry-run">--dry-run</argument>
       </exe>
       <gpdsc name="$P/STMicroelectronics.potentiometer_part_drivers.gpdsc"/>
@@ -76,7 +85,7 @@
         <file category="source" name="adc/potentiometer.c"/>
       </files>
     </component>
-    <component generator="potentiometer_mx2codegen" Cclass="Board Part" Cgroup="STM32CubeMX2 Config" Csub="POTENTIOMETER ADC" Cversion="1.0.0" condition="POTENTIOMETER ADC CFG Condition" maxInstances="10">
+    <component generator="potentiometer_mx2codegen" Cclass="Board Part" Cgroup="STM32CubeMX2 Config" Csub="POTENTIOMETER ADC" Cversion="1.1.0" condition="POTENTIOMETER ADC CFG Condition" maxInstances="10">
       <description>Potentiometer ADC STM32CubeMX2 Config</description>
       <environments>
         <environment name="STM32Cube">
